@@ -1,0 +1,12 @@
+# 工具私有配置
+.claude/
+.codex/
+
+# Go 构建产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
